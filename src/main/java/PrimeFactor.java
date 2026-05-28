@@ -7,6 +7,9 @@ public class PrimeFactor {
         if (number==2){
             primes.add(2);
         }
+        else if (number==3){
+            primes.add(3);
+        }
         return primes;
     }
 }
